@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>liujw · imliujw.top</title>
+  <meta name="description" content="liujw 的个人站点">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                   "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      padding: 24px;
+    }
+    main { max-width: 560px; width: 100%; }
+    .tag {
+      font-size: 12px;
+      letter-spacing: .08em;
+      color: #7d8590;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-size: clamp(2rem, 8vw, 3.25rem);
+      margin: 12px 0 8px;
+      font-weight: 600;
+      letter-spacing: -.02em;
+    }
+    .sub { color: #9198a1; line-height: 1.7; margin: 0 0 32px; }
+    .dot {
+      display: inline-block;
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: #3fb950;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; }
+    a {
+      color: #e6edf3;
+      text-decoration: none;
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 14px;
+      transition: border-color .2s, background .2s;
+    }
+    a:hover { border-color: #58a6ff; background: #161b22; }
+    footer { margin-top: 48px; font-size: 12px; color: #6e7681; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">Personal site</div>
+    <h1>liujw</h1>
+    <p class="sub">
+      <span class="dot"></span>站点运行中，内容整理中。<br>
+      这里是我的个人主页，后续会放上项目、文章和一些随手记。
+    </p>
+    <div class="links">
+      <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:hi@imliujw.top">联系我</a>
+    </div>
+    <footer>© 2026 imliujw.top</footer>
+  </main>
+</body>
+</html>
